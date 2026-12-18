@@ -10,6 +10,10 @@
   <a href="docs/screenshots/coupons.png"><img src="docs/screenshots/coupons.png" width="31%" alt="优惠券领券中心"></a>
 </p>
 
+[![管理端数据概览，展示营业额、订单趋势和订单状态分布](docs/screenshots/dashboard.png)](docs/screenshots/README.md)
+
+**[查看全部 14 张项目截图](docs/screenshots/README.md)** · 用户端 6 张 · 管理端 8 张
+
 ## 四种角色，两个入口
 
 | 角色 | 本地入口 | 主要功能 |
