@@ -5,9 +5,9 @@
 项目提供 **6 家商家、35 款菜品、6 份套餐** 和历史演示订单。支付采用模拟流程，不会产生真实扣款。
 
 <p align="center">
-  <img src="campus-server/campus-web/src/main/resources/static/images/dishes/301.png" width="31%" alt="兰州牛肉面">
-  <img src="campus-server/campus-web/src/main/resources/static/images/dishes/401.png" width="31%" alt="鸡胸肉沙拉">
-  <img src="campus-server/campus-web/src/main/resources/static/images/dishes/501.png" width="31%" alt="生椰拿铁">
+  <a href="docs/screenshots/login.png"><img src="docs/screenshots/login.png" width="31%" alt="学生账号登录"></a>
+  <a href="docs/screenshots/menu.png"><img src="docs/screenshots/menu.png" width="31%" alt="一食堂商家菜单与点餐"></a>
+  <a href="docs/screenshots/coupons.png"><img src="docs/screenshots/coupons.png" width="31%" alt="优惠券领券中心"></a>
 </p>
 
 ## 四种角色，两个入口
